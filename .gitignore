@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.docx
+*.pptx
+*.pdf
+*.zip
+presentation/
+figures/eq_*.png
+src/build_docx.py
+src/verify_docx.py
+src/capture_gui.py
+src/omml_helpers.py
+src/render_formulas.py
